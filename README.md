@@ -24,3 +24,4 @@ Then open http://localhost:8000.
 ## Publish
 
 Hosted with GitHub Pages: Settings → Pages → Deploy from a branch → `main` / root.
+
