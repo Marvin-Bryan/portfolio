@@ -1,9 +1,15 @@
 # Portfolio
 
-Personal portfolio website of Marvin Bryan J., Junior Web3 Developer.
-It is a single static page with About, Projects, Skills, and Contact sections.
+Personal portfolio website of Marvin Bryan J., Junior Frontend & Web3 Developer.
+A single static page with About, Projects, and Contact sections, plus dark mode and an English/Indonesian language switch.
 
-Built with plain **HTML** and **CSS**, without a framework or build step.
+Built with plain **HTML**, **CSS**, and **JavaScript**, without a framework or build step.
+
+## Files
+
+- `index.html`: page content (English text)
+- `style.css`: styles, colors, and dark mode
+- `script.js`: Indonesian translations, theme and language toggles, scroll animations
 
 ## Run locally
 
@@ -14,3 +20,7 @@ python -m http.server 8000
 ```
 
 Then open http://localhost:8000.
+
+## Publish
+
+Hosted with GitHub Pages: Settings → Pages → Deploy from a branch → `main` / root.
